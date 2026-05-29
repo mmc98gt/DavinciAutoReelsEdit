@@ -65,15 +65,38 @@ Mitigacion:
 - Hacer que la UI sea el punto central de configuracion.
 - Usar contratos intermedios inspeccionables.
 - No escribir codigo de producto hasta cerrar esta base documental.
+- Mantener `AutoReelGen` como nombre interno del producto y `DavinciAutoReelsEdit` como nombre de repositorio.
+- Usar Python 3.12, FastAPI local y React + TypeScript como stack inicial de Fase 1.
+- Usar SQLite, cache local en filesystem y JSON exportable como base de persistencia/contratos.
+- Usar FAISS local como primera base vectorial.
+- Priorizar Resolve API como salida del MVP, con JSON obligatorio y FCPXML/OTIO como fallback.
+- Mantener `master` como rama principal por ahora.
+- Usar commits imperativos cortos con prefijos opcionales como `docs:`, `feat:`, `test:` o `fix:`.
 
-## Decisiones abiertas
+## Decisiones aplazadas no bloqueantes
 
-- Framework final de UI: PySide6, Tauri/React, Electron o web local.
-- Base vectorial inicial: FAISS, Qdrant local u otra.
-- Formato principal de intercambio: Resolve API directa, FCPXML u OTIO para MVP.
-- Modelo local recomendado por defecto segun hardware objetivo.
-- Estrategia de distribucion e instalacion de modelos.
-- Alcance exacto del primer preview visual.
+- Modelo VLM local definitivo para captions avanzados.
+- Estrategia final de distribucion e instalacion de modelos.
+- Instalador final de escritorio.
+- Soporte macOS/Linux.
+- Renombrar `master` a `main` si se decide estandarizar el repositorio.
+- Evaluar Qdrant local en fases posteriores si FAISS se queda corto.
+- Alcance visual avanzado del preview despues del MVP auditable.
+
+## Decisiones cerradas para Fase 1
+
+Ver tambien `docs/10-preparacion-fase-1.md`, `docs/adr/0002-stack-inicial-fase-1.md` y `docs/adr/0003-convenciones-repositorio.md`.
+
+| Area | Decision | Estado |
+| --- | --- | --- |
+| Nombre | `AutoReelGen` interno, `DavinciAutoReelsEdit` repo | Cerrada |
+| UI/backend | FastAPI local + React/TypeScript | Cerrada |
+| Lenguaje motor | Python 3.12 | Cerrada |
+| Persistencia | SQLite + cache filesystem + JSON | Cerrada |
+| Vector search | FAISS inicial | Cerrada |
+| Exportacion | JSON obligatorio, Resolve API prioritaria, FCPXML/OTIO fallback | Cerrada |
+| Rama principal | Mantener `master` | Cerrada |
+| Commits | Imperativos cortos con prefijos opcionales | Cerrada |
 
 ## Criterio para decidir UI
 

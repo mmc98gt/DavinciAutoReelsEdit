@@ -26,6 +26,9 @@ AutoReelGen is a local-first GUI application for automatic reel/timeline assembl
 - `docs/07-integracion-resolve.md` defines Resolve integration.
 - `docs/08-validacion-calidad.md` defines acceptance and QA.
 - `docs/09-riesgos-decisiones.md` tracks risks and open decisions.
+- `docs/10-preparacion-fase-1.md` closes the decisions required before starting Phase 1.
+- `docs/adr/0002-stack-inicial-fase-1.md` records the initial MVP stack.
+- `docs/adr/0003-convenciones-repositorio.md` records branch, commit and phase-tracking conventions.
 - `implementación y fases/` tracks detailed phase tasks, checklists, status and evidence.
 
 ## Preferred direction

@@ -4,8 +4,8 @@
 
 | Fase | Estado | Avance documental | Avance implementacion | Ultima nota |
 | --- | --- | --- | --- | --- |
-| Fase 0 - Base del proyecto | En progreso | Alto | No aplica | Base documental y skill creadas; falta revisar si se aprueba como cierre formal |
-| Fase 1 - MVP local funcional | Pendiente | Detallado | 0% | No iniciar codigo sin confirmar stack base |
+| Fase 0 - Base del proyecto | Completado | Completo | No aplica | Decisiones cerradas, stack definido y Fase 1 preparada sin iniciar codigo |
+| Fase 1 - MVP local funcional | Pendiente | Detallado | 0% | Lista para iniciar cuando el usuario lo pida explicitamente |
 | Fase 2 - Calidad de montaje | Pendiente | Detallado | 0% | Depende de MVP y contratos estables |
 | Fase 3 - Producto usable | Pendiente | Detallado | 0% | Depende de cola, cache y diagnosticos solidos |
 | Fase 4 - Asistente avanzado | Pendiente | Detallado | 0% | Depende de datos, feedback loop y calidad del planner |
@@ -22,11 +22,11 @@
 | Fecha | Cambio | Fase afectada | Evidencia |
 | --- | --- | --- | --- |
 | 2026-05-29 | Creacion de carpeta de implementacion y fases con detalle operativo | Todas | Archivos markdown de esta carpeta |
+| 2026-05-29 | Cierre documental de Fase 0 y preparacion de entrada a Fase 1 | Fase 0 | `docs/10-preparacion-fase-1.md`, ADR 0002, ADR 0003, fase 0 completada |
 
 ## Proximas decisiones necesarias
 
-- Elegir framework de UI inicial.
-- Elegir formato de proyecto local.
-- Elegir motor de persistencia inicial.
-- Elegir primer conjunto de proveedores locales.
-- Definir si `master` o `main` sera la rama principal del repo.
+- Iniciar Fase 1 solo cuando el usuario lo pida.
+- Validar durante Fase 1 si React + TypeScript debe empaquetarse con Tauri u otra opcion de escritorio.
+- Elegir modelo VLM local definitivo en Fase 1/Fase 2 segun hardware.
+- Evaluar instalador final en una fase posterior.

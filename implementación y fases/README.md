@@ -14,7 +14,7 @@ Esta carpeta es el tablero documental operativo de AutoReelGen. Complementa el p
 
 | Fase | Documento | Estado inicial | Objetivo |
 | --- | --- | --- | --- |
-| Fase 0 | [fase-0-base-del-proyecto.md](fase-0-base-del-proyecto.md) | En progreso documental | Dejar cerrada la base antes de programar |
+| Fase 0 | [fase-0-base-del-proyecto.md](fase-0-base-del-proyecto.md) | Completado | Dejar cerrada la base antes de programar |
 | Fase 1 | [fase-1-mvp-local-funcional.md](fase-1-mvp-local-funcional.md) | Pendiente | Generar una timeline basica desde UI |
 | Fase 2 | [fase-2-calidad-de-montaje.md](fase-2-calidad-de-montaje.md) | Pendiente | Mejorar seleccion, ritmo y control |
 | Fase 3 | [fase-3-producto-usable.md](fase-3-producto-usable.md) | Pendiente | Convertir el MVP en herramienta diaria |

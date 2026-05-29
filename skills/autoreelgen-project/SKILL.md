@@ -34,7 +34,10 @@ Start with `references/project-context.md` for a compact project brief. Then loa
 - Resolve integration: `docs/07-integracion-resolve.md`
 - Quality validation: `docs/08-validacion-calidad.md`
 - Risks and open decisions: `docs/09-riesgos-decisiones.md`
+- Phase 1 preparation decisions: `docs/10-preparacion-fase-1.md`
 - Architecture decision record: `docs/adr/0001-arquitectura-local-first-hibrida.md`
+- Initial MVP stack decision: `docs/adr/0002-stack-inicial-fase-1.md`
+- Repository conventions: `docs/adr/0003-convenciones-repositorio.md`
 - Operational phase tracking: `implementación y fases/README.md`
 - Global phase status: `implementación y fases/estado-global.md`
 - Phase update template: `implementación y fases/plantilla-actualizacion-fase.md`

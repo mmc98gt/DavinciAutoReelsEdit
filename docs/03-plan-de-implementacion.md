@@ -18,6 +18,8 @@ Tareas:
 
 Estado esperado: documentacion lista para iniciar implementacion sin ambiguedades grandes.
 
+Estado de cierre: completada documentalmente. Las decisiones de entrada para Fase 1 estan registradas en `docs/10-preparacion-fase-1.md`.
+
 ## Fase 1 - MVP local funcional
 
 Objetivo: generar una timeline basica desde UI para un caso corto.
