@@ -11,6 +11,7 @@ AutoReelGen is a local-first GUI application for automatic reel/timeline assembl
 - Providers and models must be swappable by capability, preferably at runtime when no active job would be invalidated.
 - DaVinci Resolve is an export/assembly target, not the intelligence layer.
 - Intermediate contracts must remain inspectable for debugging and regeneration.
+- Phase markdown in `implementación y fases/` must be updated autonomously whenever work changes documentation, architecture, code, tests, UI, providers or Resolve behavior.
 
 ## Current documentation
 
@@ -25,6 +26,7 @@ AutoReelGen is a local-first GUI application for automatic reel/timeline assembl
 - `docs/07-integracion-resolve.md` defines Resolve integration.
 - `docs/08-validacion-calidad.md` defines acceptance and QA.
 - `docs/09-riesgos-decisiones.md` tracks risks and open decisions.
+- `implementación y fases/` tracks detailed phase tasks, checklists, status and evidence.
 
 ## Preferred direction
 

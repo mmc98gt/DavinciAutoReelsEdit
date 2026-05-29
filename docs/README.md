@@ -19,6 +19,7 @@ La idea original esta en [idea.md](../idea.md). La decision base es construir un
 - [08-validacion-calidad.md](08-validacion-calidad.md): criterios de aceptacion y QA.
 - [09-riesgos-decisiones.md](09-riesgos-decisiones.md): riesgos, mitigaciones y decisiones abiertas.
 - [adr/0001-arquitectura-local-first-hibrida.md](adr/0001-arquitectura-local-first-hibrida.md): primera decision arquitectonica formal.
+- [../implementación y fases/README.md](../implementación%20y%20fases/README.md): seguimiento operativo detallado por fases, tareas y checklists.
 
 ## Reglas de producto
 

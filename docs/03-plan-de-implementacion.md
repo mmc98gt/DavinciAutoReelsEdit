@@ -1,5 +1,7 @@
 # Plan de Implementacion
 
+El detalle operativo de cada fase vive en `implementación y fases/`. Este documento mantiene el roadmap resumido; los checklists, evidencias y estado vivo se actualizan en los markdown de esa carpeta.
+
 ## Fase 0 - Base del proyecto
 
 Objetivo: dejar clara la direccion antes de programar.
