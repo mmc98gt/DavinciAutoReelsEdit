@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoReelGen Project"
+  short_description: "Planifica y evoluciona AutoReelGen"
+  default_prompt: "Use $autoreelgen-project para planificar o modificar la arquitectura, documentacion y roadmap de AutoReelGen."
