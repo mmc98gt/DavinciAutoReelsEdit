@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AutoReelGen</title>
+    <link rel="stylesheet" href="/static/app/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div class="brand-block">
+          <span class="brand-mark">AR</span>
+          <div>
+            <h1>AutoReelGen</h1>
+            <p id="health" class="muted">Conectando con el motor local</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <span id="saveState" class="status-pill neutral">Sin proyecto</span>
+          <button id="loadLast" class="ghost-button" title="Abrir ultimo proyecto">Abrir ultimo</button>
+          <button id="runAnalysisTop" class="primary-button">Analizar</button>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <aside class="flow-rail" aria-label="Flujo principal">
+          <button class="step-button active" data-view="project">
+            <span class="step-index">1</span>
+            <span>
+              <strong>Proyecto</strong>
+              <small id="stepProject">Pendiente</small>
+            </span>
+          </button>
+          <button class="step-button" data-view="media">
+            <span class="step-index">2</span>
+            <span>
+              <strong>Medios</strong>
+              <small id="stepMedia">Sin analizar</small>
+            </span>
+          </button>
+          <button class="step-button" data-view="analysis">
+            <span class="step-index">3</span>
+            <span>
+              <strong>Analisis</strong>
+              <small id="stepAnalysis">Listo</small>
+            </span>
+          </button>
+          <button class="step-button" data-view="preview">
+            <span class="step-index">4</span>
+            <span>
+              <strong>Preview</strong>
+              <small id="stepPreview">Sin plan</small>
+            </span>
+          </button>
+          <button class="step-button" data-view="exports">
+            <span class="step-index">5</span>
+            <span>
+              <strong>Export</strong>
+              <small id="stepExports">Pendiente</small>
+            </span>
+          </button>
+        </aside>
+
+        <section class="workbench">
+          <section id="project" class="view active">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Setup local</p>
+                <h2>Proyecto y entrada</h2>
+              </div>
+              <button id="createProject" class="secondary-button">Guardar proyecto</button>
+            </div>
+
+            <div class="setup-grid">
+              <form class="surface setup-form" id="projectForm">
+                <div class="field-block full">
+                  <label for="projectName">Nombre</label>
+                  <input id="projectName" value="Mi reel local" autocomplete="off" />
+                </div>
+                <div class="field-block full path-field" data-path-for="rootPath">
+                  <label for="rootPath">Carpeta del proyecto</label>
+                  <div class="path-control">
+                    <input id="rootPath" placeholder="/ruta/proyecto" autocomplete="off" />
+                    <button type="button" class="ghost-button path-picker" data-kind="project_dir" data-target="rootPath">Seleccionar</button>
+                  </div>
+                  <span class="field-hint">Cache, artefactos y exports.</span>
+                </div>
+                <div class="field-block path-field" data-path-for="rawVideoFolder">
+                  <label for="rawVideoFolder">Brutos</label>
+                  <div class="path-control">
+                    <input id="rawVideoFolder" placeholder="/ruta/brutos" autocomplete="off" />
+                    <button type="button" class="ghost-button path-picker" data-kind="raw_dir" data-target="rawVideoFolder">Seleccionar</button>
+                  </div>
+                  <span class="field-hint">Carpeta con clips de video.</span>
+                </div>
+                <div class="field-block path-field" data-path-for="mainAudioFile">
+                  <label for="mainAudioFile">Audio principal</label>
+                  <div class="path-control">
+                    <input id="mainAudioFile" placeholder="/ruta/audio.mp3, .wav, .m4a..." autocomplete="off" />
+                    <button type="button" class="ghost-button path-picker" data-kind="audio_file" data-target="mainAudioFile">Seleccionar</button>
+                  </div>
+                  <span class="field-hint">Acepta WAV, MP3, M4A, AAC, FLAC, OGG, OPUS, AIFF y sidecar .txt.</span>
+                </div>
+              </form>
+
+              <div class="surface config-card">
+                <div class="card-title">
+                  <h3>Formato</h3>
+                  <span class="status-pill good">Reels</span>
+                </div>
+                <div class="compact-grid">
+                  <div class="field-block">
+                    <label for="fps">FPS</label>
+                    <input id="fps" type="number" min="1" value="30" />
+                  </div>
+                  <div class="field-block">
+                    <label for="resolution">Resolucion</label>
+                    <input id="resolution" value="1080x1920" />
+                  </div>
+                </div>
+                <details class="advanced-panel">
+                  <summary>Opciones avanzadas</summary>
+                  <div class="field-block">
+                    <label for="providerPolicy">Politica de proveedores</label>
+                    <select id="providerPolicy">
+                      <option value="local">Local</option>
+                      <option value="hybrid">Hibrido</option>
+                      <option value="cloud">Cloud</option>
+                    </select>
+                  </div>
+                  <div class="field-block">
+                    <label for="privacy">Privacidad</label>
+                    <select id="privacy">
+                      <option value="local_only">Solo local</option>
+                      <option value="confirm_before_cloud_upload">Confirmar cloud</option>
+                    </select>
+                  </div>
+                </details>
+                <details class="advanced-panel">
+                  <summary>Modelos y API keys</summary>
+                  <div class="field-block">
+                    <label for="transcriptionModel">Modelo de transcripcion</label>
+                    <input id="transcriptionModel" value="sidecar-text" autocomplete="off" />
+                  </div>
+                  <div class="field-block">
+                    <label for="visionModel">Modelo de vision/escenas</label>
+                    <input id="visionModel" value="basic-scenes" autocomplete="off" />
+                  </div>
+                  <div class="field-block">
+                    <label for="cloudProvider">Proveedor cloud</label>
+                    <input id="cloudProvider" placeholder="openai, anthropic, custom..." autocomplete="off" />
+                  </div>
+                  <div class="field-block">
+                    <label for="cloudBaseUrl">Endpoint/base URL</label>
+                    <input id="cloudBaseUrl" placeholder="https://api..." autocomplete="off" />
+                  </div>
+                  <div class="field-block">
+                    <label for="cloudApiKey">API key</label>
+                    <input id="cloudApiKey" type="password" placeholder="sk-..." autocomplete="off" />
+                    <span class="field-hint">Se guarda en la configuracion local del proyecto.</span>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          <section id="media" class="view">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Inventario</p>
+                <h2>Medios y escenas</h2>
+              </div>
+              <span id="mediaSummary" class="status-pill neutral">Sin datos</span>
+            </div>
+            <div id="mediaPanel" class="content-grid"></div>
+          </section>
+
+          <section id="analysis" class="view">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Job local</p>
+                <h2>Analisis</h2>
+              </div>
+              <button id="runAnalysis" class="primary-button">Analizar proyecto</button>
+            </div>
+            <div class="surface job-panel">
+              <div class="progress-head">
+                <span id="jobState" class="status-pill neutral">Esperando</span>
+                <span id="jobId" class="muted">Sin job activo</span>
+              </div>
+              <div class="progress-track"><span id="progressBar"></span></div>
+              <pre id="status" class="status-log"></pre>
+            </div>
+            <div id="transcriptPanel" class="content-grid"></div>
+          </section>
+
+          <section id="preview" class="view">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Timeline propuesta</p>
+                <h2>Preview</h2>
+              </div>
+              <span id="previewSummary" class="status-pill neutral">Sin plan</span>
+            </div>
+            <div id="timeline" class="timeline-view"></div>
+          </section>
+
+          <section id="exports" class="view">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Salida editable</p>
+                <h2>Exports</h2>
+              </div>
+              <span id="exportSummary" class="status-pill neutral">Pendiente</span>
+            </div>
+            <div id="exportsPanel" class="content-grid"></div>
+            <div id="warningsPanel" class="content-grid"></div>
+          </section>
+        </section>
+      </section>
+
+      <div id="toastHost" class="toast-host" aria-live="polite"></div>
+    </main>
+    <script type="module" src="/static/app/app.js"></script>
+  </body>
+</html>

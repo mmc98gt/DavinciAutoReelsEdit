@@ -36,6 +36,16 @@ Mitigacion:
 - Fallbacks locales.
 - Registro de datos enviados.
 
+### Credenciales en proyecto local
+
+Riesgo: guardar API keys dentro de la configuracion local del proyecto puede exponer secretos si el usuario comparte la carpeta.
+
+Mitigacion:
+
+- Mostrar la API key como campo password en UI.
+- Mantener el guardado local y no enviarla salvo politica cloud/hibrida explicita.
+- Evaluar llavero del sistema o variables de entorno en Fase 3.
+
 ### Integracion fragil con Resolve
 
 Riesgo: diferencias de version, SDK o entorno Python.
@@ -58,6 +68,17 @@ Mitigacion:
 - Presets claros.
 - Explicaciones cortas junto a controles criticos.
 
+### UI pobre o demasiado tecnica
+
+Riesgo: el MVP funciona, pero la interfaz parece un prototipo y reduce la confianza del usuario.
+
+Mitigacion:
+
+- Crear una fase intermedia especifica de UI.
+- Priorizar flujo guiado, preview visual y estados claros.
+- Usar un stack moderno pero ligero.
+- Evitar dependencias obligatorias de Node/npm para correr la app.
+
 ## Decisiones tomadas
 
 - Usar arquitectura local-first hibrida.
@@ -72,6 +93,9 @@ Mitigacion:
 - Priorizar Resolve API como salida del MVP, con JSON obligatorio y FCPXML/OTIO como fallback.
 - Mantener `master` como rama principal por ahora.
 - Usar commits imperativos cortos con prefijos opcionales como `docs:`, `feat:`, `test:` o `fix:`.
+- Crear Fase 1.5 para rediseñar la UI manteniendo instalacion ligera.
+- Mantener la UI de Fase 1.5 como web local con ES modules, sin Node/npm ni bundler obligatorio.
+- Permitir configurar modelos, endpoint y API key desde UI avanzada de proyecto.
 
 ## Decisiones aplazadas no bloqueantes
 
@@ -82,6 +106,8 @@ Mitigacion:
 - Renombrar `master` a `main` si se decide estandarizar el repositorio.
 - Evaluar Qdrant local en fases posteriores si FAISS se queda corto.
 - Alcance visual avanzado del preview despues del MVP auditable.
+- Adoptar TypeScript/build frontend solo como ruta opcional futura si el coste de mantenimiento lo justifica.
+- Mover API keys a keychain/credential store en una fase posterior.
 
 ## Decisiones cerradas para Fase 1
 

@@ -23,6 +23,7 @@ La idea original esta en [idea.md](../idea.md). La decision base es construir un
 - [adr/0002-stack-inicial-fase-1.md](adr/0002-stack-inicial-fase-1.md): stack inicial elegido para el MVP.
 - [adr/0003-convenciones-repositorio.md](adr/0003-convenciones-repositorio.md): ramas, commits y seguimiento documental.
 - [../implementación y fases/README.md](../implementación%20y%20fases/README.md): seguimiento operativo detallado por fases, tareas y checklists.
+- [../implementación y fases/fase-1-5-ui-moderna-ligera.md](../implementación%20y%20fases/fase-1-5-ui-moderna-ligera.md): fase intermedia para rediseñar la UI manteniendo instalacion ligera.
 
 ## Reglas de producto
 

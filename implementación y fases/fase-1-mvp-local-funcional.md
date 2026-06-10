@@ -6,9 +6,9 @@ Construir una primera version usable desde interfaz grafica que permita seleccio
 
 ## Estado
 
-Estado actual: Pendiente.
+Estado actual: MVP inicial implementado.
 
-No debe iniciarse codigo de esta fase hasta cerrar o aplazar las decisiones tecnicas de Fase 0.
+Fase 0 quedo cerrada en `docs/10-preparacion-fase-1.md`. Esta fase ya cuenta con una primera implementacion local funcional basada en Python, servidor local, UI web, contratos, planner, export JSON/FCPXML y tests minimos.
 
 ## Resultado esperado
 
@@ -31,23 +31,23 @@ El usuario abre la app sin parametros, selecciona medios, pulsa analizar, revisa
 
 ## Checklist principal
 
-- [ ] Elegir stack de UI.
-- [ ] Definir estructura del proyecto de codigo.
-- [ ] Implementar arranque simple.
-- [ ] Implementar creacion/apertura de proyecto.
-- [ ] Implementar selectores de archivos/carpetas.
-- [ ] Implementar configuracion basica desde UI.
-- [ ] Implementar job queue local.
-- [ ] Implementar escaneo de medios.
-- [ ] Implementar transcripcion local inicial.
-- [ ] Implementar deteccion de escenas inicial.
-- [ ] Implementar contratos `ProjectConfig`, `AudioAnalysis`, `VisualAnalysis`, `EditDecisionPlan`.
-- [ ] Implementar planner inicial.
-- [ ] Implementar preview basico.
-- [ ] Implementar exportador JSON.
-- [ ] Implementar exportador Resolve o alternativa FCPXML/OTIO.
-- [ ] Implementar tests minimos.
-- [ ] Actualizar documentacion y estado de fase.
+- [x] Elegir stack de UI.
+- [x] Definir estructura del proyecto de codigo.
+- [x] Implementar arranque simple.
+- [x] Implementar creacion/apertura de proyecto.
+- [x] Implementar selectores de archivos/carpetas.
+- [x] Implementar configuracion basica desde UI.
+- [x] Implementar job queue local.
+- [x] Implementar escaneo de medios.
+- [x] Implementar transcripcion local inicial.
+- [x] Implementar deteccion de escenas inicial.
+- [x] Implementar contratos `ProjectConfig`, `AudioAnalysis`, `VisualAnalysis`, `EditDecisionPlan`.
+- [x] Implementar planner inicial.
+- [x] Implementar preview basico.
+- [x] Implementar exportador JSON.
+- [x] Implementar exportador Resolve o alternativa FCPXML/OTIO.
+- [x] Implementar tests minimos.
+- [x] Actualizar documentacion y estado de fase.
 
 ## Tareas detalladas
 
@@ -55,11 +55,11 @@ El usuario abre la app sin parametros, selecciona medios, pulsa analizar, revisa
 
 Checklist:
 
-- [ ] Comparar PySide6, Tauri/React, Electron y web local.
-- [ ] Evaluar empaquetado en Windows.
-- [ ] Evaluar integracion con Python y trabajos largos.
-- [ ] Evaluar preview de miniaturas y timeline.
-- [ ] Registrar decision en `docs/09-riesgos-decisiones.md` o ADR.
+- [x] Comparar PySide6, Tauri/React, Electron y web local.
+- [x] Evaluar empaquetado en Windows.
+- [x] Evaluar integracion con Python y trabajos largos.
+- [x] Evaluar preview de miniaturas y timeline.
+- [x] Registrar decision en `docs/09-riesgos-decisiones.md` o ADR.
 
 Criterio de aceptacion:
 
@@ -69,11 +69,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Crear estructura de carpetas de codigo segun `docs/02-arquitectura.md`.
-- [ ] Separar UI, orquestador, modelos, analisis, planner, storage y exportadores.
-- [ ] Definir convencion de configuracion global y por proyecto.
-- [ ] Definir ubicacion de cache y artefactos generados.
-- [ ] Evitar hardcodear modelos o rutas de usuario.
+- [x] Crear estructura de carpetas de codigo segun `docs/02-arquitectura.md`.
+- [x] Separar UI, orquestador, modelos, analisis, planner, storage y exportadores.
+- [x] Definir convencion de configuracion global y por proyecto.
+- [x] Definir ubicacion de cache y artefactos generados.
+- [x] Evitar hardcodear modelos o rutas de usuario.
 
 Criterio de aceptacion:
 
@@ -83,11 +83,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Crear entrada principal de app.
-- [ ] Arrancar sin argumentos obligatorios.
-- [ ] Mostrar pantalla inicial de proyectos.
-- [ ] Permitir abrir ultimo proyecto.
-- [ ] Manejar errores de arranque con mensaje visual.
+- [x] Crear entrada principal de app.
+- [x] Arrancar sin argumentos obligatorios.
+- [x] Mostrar pantalla inicial de proyectos.
+- [x] Permitir abrir ultimo proyecto.
+- [x] Manejar errores de arranque con mensaje visual.
 
 Criterio de aceptacion:
 
@@ -97,11 +97,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Crear modelo de proyecto.
-- [ ] Guardar nombre, rutas, formato, estilo y proveedores.
-- [ ] Permitir editar configuracion desde UI.
-- [ ] Persistir cambios de forma segura.
-- [ ] Validar rutas inexistentes o movidas.
+- [x] Crear modelo de proyecto.
+- [x] Guardar nombre, rutas, formato, estilo y proveedores.
+- [x] Permitir editar configuracion desde UI.
+- [x] Persistir cambios de forma segura.
+- [x] Validar rutas inexistentes o movidas.
 
 Criterio de aceptacion:
 
@@ -111,11 +111,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Escanear carpeta de brutos.
-- [ ] Detectar extensiones soportadas.
-- [ ] Extraer metadatos basicos con herramienta local.
-- [ ] Mostrar listado de medios en UI.
-- [ ] Registrar errores por archivo sin detener todo el job.
+- [x] Escanear carpeta de brutos.
+- [x] Detectar extensiones soportadas.
+- [x] Extraer metadatos basicos con herramienta local.
+- [x] Mostrar listado de medios en UI.
+- [x] Registrar errores por archivo sin detener todo el job.
 
 Criterio de aceptacion:
 
@@ -125,11 +125,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Integrar primer proveedor local de transcripcion.
-- [ ] Generar timestamps por segmento.
-- [ ] Segmentar por frases o pausas.
-- [ ] Guardar `AudioAnalysis`.
-- [ ] Mostrar transcripcion en UI.
+- [x] Integrar primer proveedor local de transcripcion.
+- [x] Generar timestamps por segmento.
+- [x] Segmentar por frases o pausas.
+- [x] Guardar `AudioAnalysis`.
+- [x] Mostrar transcripcion en UI.
 
 Criterio de aceptacion:
 
@@ -139,11 +139,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Detectar escenas.
-- [ ] Extraer keyframes o miniaturas.
-- [ ] Generar descripcion simple o tags iniciales.
-- [ ] Guardar `VisualAnalysis`.
-- [ ] Mostrar escenas detectadas en UI.
+- [x] Detectar escenas.
+- [x] Extraer keyframes o miniaturas.
+- [x] Generar descripcion simple o tags iniciales.
+- [x] Guardar `VisualAnalysis`.
+- [x] Mostrar escenas detectadas en UI.
 
 Criterio de aceptacion:
 
@@ -153,12 +153,12 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Construir consulta visual por segmento.
-- [ ] Buscar candidatos.
-- [ ] Aplicar scoring inicial.
-- [ ] Evitar repeticion inmediata de mismo bruto.
-- [ ] Ajustar duracion al segmento de audio.
-- [ ] Guardar razones y confianza.
+- [x] Construir consulta visual por segmento.
+- [x] Buscar candidatos.
+- [x] Aplicar scoring inicial.
+- [x] Evitar repeticion inmediata de mismo bruto.
+- [x] Ajustar duracion al segmento de audio.
+- [x] Guardar razones y confianza.
 
 Criterio de aceptacion:
 
@@ -168,11 +168,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Mostrar timeline propuesta.
-- [ ] Mostrar segmento de audio, clip elegido, razon y confianza.
-- [ ] Mostrar alternativas si existen.
-- [ ] Permitir regenerar toda la propuesta.
-- [ ] Preparar bloqueo manual aunque no sea avanzado todavia.
+- [x] Mostrar timeline propuesta.
+- [x] Mostrar segmento de audio, clip elegido, razon y confianza.
+- [x] Mostrar alternativas si existen.
+- [x] Permitir regenerar toda la propuesta.
+- [x] Preparar bloqueo manual aunque no sea avanzado todavia.
 
 Criterio de aceptacion:
 
@@ -182,11 +182,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Exportar `EditDecisionPlan` a JSON.
-- [ ] Validar rangos antes de exportar.
-- [ ] Detectar Resolve disponible si se implementa API directa.
-- [ ] Crear timeline no destructiva o archivo alternativo.
-- [ ] Reportar resultado en `ExportResult`.
+- [x] Exportar `EditDecisionPlan` a JSON.
+- [x] Validar rangos antes de exportar.
+- [x] Detectar Resolve disponible si se implementa API directa.
+- [x] Crear timeline no destructiva o archivo alternativo.
+- [x] Reportar resultado en `ExportResult`.
 
 Criterio de aceptacion:
 
@@ -196,11 +196,11 @@ Criterio de aceptacion:
 
 Checklist:
 
-- [ ] Test de contratos.
-- [ ] Test de conversion segundos/frames.
-- [ ] Test de planner con datos sinteticos.
-- [ ] Test de proveedor falso para validar swappability.
-- [ ] Test de proyecto minimo.
+- [x] Test de contratos.
+- [x] Test de conversion segundos/frames.
+- [x] Test de planner con datos sinteticos.
+- [x] Test de proveedor falso para validar swappability.
+- [x] Test de proyecto minimo.
 
 Criterio de aceptacion:
 
@@ -208,13 +208,30 @@ Criterio de aceptacion:
 
 ## Criterios para cerrar la fase
 
-- [ ] App abre sin parametros.
-- [ ] Proyecto minimo funciona de inicio a salida.
-- [ ] Hay preview antes de exportar.
-- [ ] Hay JSON depurable.
-- [ ] Hay al menos una ruta de salida editable.
-- [ ] Tests criticos pasan.
-- [ ] Fase documentada con evidencia.
+- [x] App abre sin parametros.
+- [x] Proyecto minimo funciona de inicio a salida.
+- [x] Hay preview antes de exportar.
+- [x] Hay JSON depurable.
+- [x] Hay al menos una ruta de salida editable.
+- [x] Tests criticos pasan.
+- [x] Fase documentada con evidencia.
+
+## Evidencia de implementacion
+
+- Entrada local: `python3 -m app.backend.main`.
+- UI local: `app/frontend/src/index.html`, `app/frontend/src/app/app.js`, `app/frontend/src/app/styles.css`.
+- Contratos: `app/backend/contracts.py`.
+- Proyecto y persistencia: `app/backend/project/manager.py`, `app/backend/storage/sqlite_store.py`.
+- Ingesta y analisis local minimo: `app/backend/ingest/scanner.py`, `app/backend/audio/local_transcriber.py`, `app/backend/vision/local_scene_detector.py`.
+- Planner y matching: `app/backend/planner/basic_planner.py`, `app/backend/matching/scoring.py`.
+- Exportadores: `app/backend/exporters/json_exporter.py`, `app/backend/exporters/fcpxml_exporter.py`, `app/backend/exporters/resolve_exporter.py`.
+- Tests: `python3 -m unittest discover -s tests -p 'test*.py'` pasa 11 tests.
+
+## Limitaciones aceptadas del MVP
+
+- La transcripcion local inicial usa texto sidecar junto al audio y deja el contrato preparado para faster-whisper.
+- La deteccion de escenas inicial divide clips por rangos temporales y extrae thumbnails con `ffmpeg` si esta disponible; PySceneDetect queda como mejora natural de Fase 2.
+- La exportacion Resolve directa detecta disponibilidad del SDK y reporta fallback; la salida editable funcional garantizada es FCPXML junto al JSON depurable.
 
 ## Riesgos
 

@@ -1,0 +1,4 @@
+.autoreelgen/
+__pycache__/
+*.pyc
+

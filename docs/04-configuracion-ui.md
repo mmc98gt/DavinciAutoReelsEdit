@@ -22,7 +22,7 @@ Todo comportamiento relevante debe poder configurarse desde la interfaz grafica.
 | Duracion | duracion objetivo, min/max de plano, tolerancia de ajuste | Proyecto |
 | Audio | proveedor ASR, idioma, diarizacion, segmentacion, beat detection | Proyecto/Job |
 | Vision | detector de escenas, captions, embeddings, keyframes por escena | Proyecto/Job |
-| Modelos | proveedor por capacidad, modelo, endpoint, cuantizacion, fallback | Global/Proyecto |
+| Modelos | proveedor por capacidad, modelo, endpoint, API key, cuantizacion, fallback | Global/Proyecto |
 | Scoring | pesos de semantica, calidad, movimiento, diversidad, duracion | Proyecto |
 | Privacidad | local-only, permitir cloud, pedir confirmacion antes de subir medios | Global/Proyecto |
 | Cache | ubicacion, limpiar, reusar, invalidar por modelo o parametros | Global/Proyecto |

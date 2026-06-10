@@ -1,0 +1,15 @@
+[project]
+name = "autoreelgen"
+version = "0.1.0"
+description = "Local-first MVP for generating editable reel timelines."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+server = ["fastapi>=0.111", "uvicorn>=0.30"]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+

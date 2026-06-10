@@ -51,6 +51,28 @@ Tareas principales:
 - Implementar exportador inicial.
 - Anadir tests de contratos y planificacion.
 
+## Fase 1.5 - UI moderna ligera
+
+Objetivo: mejorar la interfaz del MVP para que se sienta como una herramienta moderna, bonita y guiada, manteniendo instalacion minima.
+
+Entregables:
+
+- Rediseño visual completo.
+- Sistema visual local sin dependencia obligatoria de Node/npm.
+- Flujo guiado por pasos: Proyecto, Medios, Analisis, Preview y Exportacion.
+- Preview de timeline mas visual.
+- Estados claros de carga, error, exito y vacio.
+- Configuracion simple/avanzada.
+- Verificacion visual en navegador integrado.
+
+Tareas principales:
+
+- Decidir stack ligero definitivo.
+- Refactorizar frontend actual en componentes mantenibles.
+- Mejorar layout, navegacion, formularios y acciones.
+- Hacer el preview mas visual y auditable.
+- Documentar como correr la UI sin toolchain frontend.
+
 ## Fase 2 - Calidad de montaje
 
 Objetivo: mejorar seleccion visual, ritmo y control del usuario.
